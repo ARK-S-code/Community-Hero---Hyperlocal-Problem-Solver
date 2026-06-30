@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero - Hyperlocal Problem Solver",
+  "description": "A high-fidelity neighborhood issue tracking and collaborative mitigation platform featuring predictive risk maps, AI material estimations, whistleblower protection, and automated civic briefs.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
